@@ -1,0 +1,6 @@
+{
+  "name": "Premium SMM Panel",
+  "description": "A high-fidelity SMM Panel platform featuring a landing page, dynamic order tracking, payment processing, ticket support, API endpoints, referral program, and a comprehensive admin control dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
